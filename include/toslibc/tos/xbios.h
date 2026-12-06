@@ -20,6 +20,13 @@
 rtype_ xbios_##name_(__VA_ARGS__);
 XBIOS_CALL(XBIOS_DECALARE)
 
+enum {	/* Xbtimer */
+	XB_TIMERA = 0,
+	XB_TIMERB = 1,
+	XB_TIMERC = 2,
+	XB_TIMERD = 3,
+};
+
 /**
  * xbios_supexecarg - variant of xbios_supexec with argument
  * @func: function to be called in supervisor mode
