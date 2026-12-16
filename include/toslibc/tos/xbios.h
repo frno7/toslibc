@@ -20,6 +20,12 @@
 rtype_ xbios_##name_(__VA_ARGS__);
 XBIOS_CALL(XBIOS_DECALARE)
 
+enum {
+#define XBIOS_ENUM(opcode_, rtype_, name_, ptypes_, ...)		\
+	XBIOS_##name_ = opcode_,
+XBIOS_CALL(XBIOS_ENUM)
+};
+
 enum {	/* Xbtimer */
 	XB_TIMERA = 0,
 	XB_TIMERB = 1,

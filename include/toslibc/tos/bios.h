@@ -17,4 +17,10 @@
 rtype_ bios_##name_(__VA_ARGS__);
 BIOS_CALL(BIOS_DECALARE)
 
+enum {
+#define BIOS_ENUM(opcode_, rtype_, name_, ptypes_, ...)			\
+	BIOS_##name_ = opcode_,
+BIOS_CALL(BIOS_ENUM)
+};
+
 #endif /* _TOSLIBC_TOS_BIOS_H */

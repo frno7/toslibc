@@ -86,6 +86,12 @@ struct _datetime {
 rtype_ gemdos_##name_(__VA_ARGS__);
 GEMDOS_CALL(GEMDOS_DECLARE)
 
+enum {
+#define GEMDOS_ENUM(opcode_, rtype_, name_, ptypes_, ...)		\
+	GEMDOS_##name_ = opcode_,
+GEMDOS_CALL(GEMDOS_ENUM)
+};
+
 void __NORETURN gemdos_ptermres(int16_t code);
 
 #endif /* _TOSLIBC_TOS_GEMDOS_H */
