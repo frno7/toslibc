@@ -34,4 +34,9 @@ enum {	/* Xbtimer */
  */
 void xbios_supexecarg(void (*func)(void *arg), void *arg);
 
+enum {	/* Blitmode */
+	BLIT_SOFT = 1,	/* If set, use blitter hardware, otherwise software. */
+	BLIT_HARD = 2,	/* If set, blitter hardware is available. */
+};
+
 #endif /* _TOSLIBC_TOS_XBIOS_H */

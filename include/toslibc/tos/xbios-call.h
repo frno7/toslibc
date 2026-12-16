@@ -46,6 +46,7 @@ call(0x23, int16_t, kbrate,      ww,        int16_t delay, int16_t reprate)			\
 call(0x24, void,    prtblk,      l,         void *pblkptr)					\
 call(0x25, void,    vsync,,void)								\
 call(0x26, void,    supexec,     l,         void (*func)(void))					\
-call(0x27, void,    puntaes,,void)
+call(0x27, void,    puntaes,,void)								\
+call(0x40, int16_t, blitmode,    w,         int16_t mode)
 
 #endif /* _TOSLIBC_TOS_XBIOS_CALL_H */
