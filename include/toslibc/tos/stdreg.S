@@ -25,6 +25,7 @@
 #define a4 REG_(a4)
 #define a5 REG_(a5)
 #define a6 REG_(a6)
+#define a7 REG_(a7)
 #define sp REG_(sp)
 #define sr REG_(sr)
 #define pc REG_(pc)
